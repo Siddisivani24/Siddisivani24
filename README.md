@@ -16,4 +16,4 @@
 To grow as a skilled Full-Stack Developer by exploring new technologies and building impactful applications.
 
 ### 💡 Currently Interested In
-.NET Full Stack | Angular | DevOps | Cloud Technologies
+.NET Full Stack | Angular | DevOps | Cloud Technologies|GCP
