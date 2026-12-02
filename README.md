@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I'm Sivani!
 
-<!--
-**Siddisivani24/Siddisivani24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **System Engineer with 18 months of experience in .Net Full-Stack Development.
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🌐 Frontend: Angular, HTML, CSS
+- ⚙️ Backend: .NET, C#
+- 🗄️ Database: SQL Server
+- 🔄 DevOps: CI/CD, Build & Deployment, Git
+- 🛠️ Experienced in developing features, bug fixing, and application maintenance.
+- 🧩 Passionate about problem-solving and writing clean, efficient code.
+- 📚 Always eager to learn new technologies and improve my technical skills.
+- 🤝 Enjoy collaborating with teams and sharing knowledge.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Career Goal
+To grow as a skilled Full-Stack Developer by exploring new technologies and building impactful applications.
+
+### 💡 Currently Interested In
+.NET Full Stack | Angular | DevOps | Cloud Technologies
